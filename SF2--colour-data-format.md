@@ -29,15 +29,19 @@ For example, an RGB channel value of 255 or 240 would both divide down to 15, wh
 
 The 4 bits of X are used in some non-SF2 formats to extend the colour depth of each channel (doubling the number of colours representable to 8192). When converting from an RGB value (dividing each channel's value by 16), the remainder is used to determine the value of X.
 
-If the remainder is > 0.5, add the following value to X:
-From red channel: 4
-From green channel: 2
-From blue channel: 1
+If the remainder is > 0.5, add the following value to X:  
+From red channel: 4  
+From green channel: 2  
+From blue channel: 1 
 
-So rgb(255, 0, 0) would be represented as 004F in SF2T's byteswapped GBXR format.
-rgb(247, 0, 0) would be 000F.
-rgb(0, 248, 0) would be F020.
-and rgb(255, 255, 0) would be F06F.
+Here are some rgb representations in SF2T's byteswapped GBXR format:
+
+   RGB value   | GBXR
+---------------|-----
+255, 0, 0 | 004F
+247, 0, 0 | 000F
+0, 248, 0 | F020
+255, 255, 0 | F06F
 
 
 
