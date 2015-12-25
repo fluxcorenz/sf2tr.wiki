@@ -25,7 +25,7 @@ If your browser supports HTML5 canvas (tested in Safari and Chrome), try http://
 
 PALMOD allows for easy palette modification for a few Capcom arcade games. Unfortunately it currently does not support SF2T, but can still be useful for editing palettes.
 
-You will need the "sfxe.04a" file from the ssf2t ROM, and the CPS2-enabled PALMOD from http://versuscolors.com/palmod.zip
+You will need the "sfxe.04a" file from the ssf2t ROM, and the CPS2-enabled PALMOD from http://versuscolors.com/palmod.zip (mirror https://mega.nz/#!s8hQkA6A!PtTERaWXWK_zGLi4MMRqR5kqdtuXuzEdGgCozqGJb0w)
 
 In PALMOD, File->Load File and select from the filetype dropdown "SSF2T (sfxe.04a)", then locate the file.
 
